@@ -24,6 +24,7 @@
     <ProjectGuid>{81e9e2b9-e502-44d9-9bf7-2d303698008e}</ProjectGuid>
     <RootNamespace>project6MathsQuestions</RootNamespace>
     <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+    <ProjectName>project.2Math'sQuestions_Game</ProjectName>
   </PropertyGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
